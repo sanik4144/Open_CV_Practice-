@@ -1,8 +1,6 @@
 import numpy as np
 import cv2
 
-import utils.transport
-import utils.session
 cap = cv2.VideoCapture(0)
 
     # Change the Resolution of Video /start/
